@@ -1,16 +1,3 @@
-"""
-基于物理约束时空分解图神经网络的海面温度智能预测方法
-Physics-Informed Spatio-Temporal Decomposition Graph Neural Network for SST Prediction
-
-根据专利技术交底书v4实现的完整模型，包含：
-1. 数据预处理与图构建
-2. 动态关系图学习
-3. 时空嵌入学习及融合
-4. 趋势-季节性分解机制
-5. 编码器-解码器架构
-6. 物理约束项
-"""
-
 import torch
 import torch.nn as nn
 import torch.nn.functional as F
