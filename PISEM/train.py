@@ -1,10 +1,3 @@
-"""
-基于物理约束时空分解图神经网络的海面温度智能预测 - 训练脚本
-Physics-Informed Spatio-Temporal Decomposition Network Training for SST Prediction
-
-对应专利技术交底书v4的完整实现
-"""
-
 import pandas as pd
 import numpy as np
 import os
